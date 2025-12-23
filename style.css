@@ -1,0 +1,104 @@
+/* ================= GLOBAL ================= */
+:root {
+    --pink-main: #65baff;
+    --pink-soft: #beebfa;
+    --pink-dark: #3de5ff;
+    --text-dark: #0051b3;
+}
+
+body {
+    background: linear-gradient(135deg, var(--pink-soft), #ffffff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.pink-navbar {
+    background: linear-gradient(90deg, #7eb4ff, var(--pink-main));
+}
+
+/* ================= CARD ================= */
+.card {
+    border-radius: 14px;
+    overflow: hidden;
+    animation: fadeIn 0.6s ease;
+}
+
+/* ================= TABLE ================= */
+.table {
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.table thead {
+    background-color: #d1e3ff;
+    color: var(--text-dark);
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #fff0f7;
+    transform: scale(1.01);
+}
+
+/* ================= BUTTON ================= */
+.btn-primary,
+.btn-pink {
+    background-color: var(--pink-main);
+    border: none;
+    color: #fff;
+    transition: all 0.25s ease;
+}
+
+.btn-primary:hover,
+.btn-pink:hover {
+    background-color: var(--pink-dark);
+    transform: translateY(-2px);
+}
+
+.btn-danger {
+    background-color: #ff4d6d;
+    border: none;
+}
+
+.btn-warning {
+    background-color: #ffcff1;
+    border: none;
+}
+
+/* ================= PAGINATION ================= */
+.pagination .page-link {
+    color: var(--pink-dark);
+    border-radius: 50%;
+    margin: 0 3px;
+}
+
+.pagination .active .page-link {
+    background-color: var(--pink-main);
+    border-color: var(--pink-main);
+    color: #fff;
+}
+
+/* ================= IMAGE ================= */
+.table img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(132, 101, 255, 0.3);
+}
+
+/* ================= ANIMATION ================= */
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
