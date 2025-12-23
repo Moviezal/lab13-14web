@@ -1,15 +1,15 @@
-# 🌐 PRAKTIKUM 13/14
-🏫 **Universitas Pelita Bangsa**
+# PRAKTIKUM 13 dan 14
+**Universitas Pelita Bangsa**
 
-💐 **Nama:** Leni
+**Nama:** Muhammad Hafizh Alfauzi
 
-🆔 **NIM:** 312410442
+**NIM:** 312410501
 
-💻 **Kelas:** TI.24.A5
+**Kelas:** TI.24.A5
 
-👨‍💻 **Mata Kuliah:** Pemrograman Web
+**Mata Kuliah:** Web Programming
 
-📅 **Dosen Pengampu:** Agung Nugroho, S.Kom., M.Kom
+**Dosen Pengampu:** Agung Nugroho, S.Kom., M.Kom
 
  ## 📂 **Struktur Folder Project**
 
@@ -137,4 +137,5 @@ if (!$koneksi) {
    - Copy folder project ke dalam direktori `htdocs` di XAMPP.
    - Buka browser dan akses `http://localhost/prak13`.
 ```
+
 
